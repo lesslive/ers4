@@ -1,7 +1,7 @@
 ---
 description: LessLive 官方说明，构建 LessLive 世界观的唯一入口
 created: 2026-10-20 星期二 12:54
-modified: 2026-12-05 星期六 15:02
+modified: 2026-12-06 星期日 09:07
 tags: [model]
 published: false
 sticker: lucide//bird
@@ -11,7 +11,7 @@ sticker: lucide//bird
 <h1>LessLive</h1>
 <a href="https://github.com/lesslive"><img src="https://img.shields.io/badge/Join-LessLive-orange.svg" alt="Join LessLive"></a>
 <img src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-blue.svg" alt="License">
-<img src="https://img.shields.io/badge/Obsidian-v1.0+-purple.svg" alt="Obsidian">
+<img src="https://img.shields.io/badge/Community-Open-brightgreen.svg" alt="Community">
 <h3>普通人在 AI 时代的生存与生活</h3>
 <p><strong>把个人经验产品化</strong></p>
 </div>
@@ -65,7 +65,7 @@ sticker: lucide//bird
 克隆仓库到本地，接入 AI Agent（如 Codex、WorkBuddy、DeepSeek Harness 等）。把你的生活、工作、兴趣、爱好、学习……，最好还有你想要的、喜欢的、讨厌的以及为什么……告诉你的 AI 助手，让它协助你：
 - **把朋友圈变成生活圈**
 
-    把生活变成人们愿意追更的故事，看看能不能收获真正懂你伙伴，慢慢形成滋养自己的生活圈。
+    把生活变成人们愿意追更的故事，看看能不能收获真正懂你的伙伴，慢慢形成滋养自己的生活圈。
 
 - **构建你的人生博物馆**
 
@@ -75,7 +75,7 @@ sticker: lucide//bird
 
     访问社区的[成员仓库](https://github.com/orgs/lesslive/repositories)，让它把大家的经验和故事带回来讲给你听。帮你把仓库也同步上去，[成为我们的邻居](https://github.com/orgs/lesslive/discussions/1)，收获你的生活圈。
 
-🤝 期待和你你一起能探索出更多有趣的玩法。
+🤝 期待和你一起能探索出更多有趣的玩法。
 
 ---
 
